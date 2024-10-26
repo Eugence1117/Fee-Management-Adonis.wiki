@@ -1,4 +1,5 @@
-Welcome to the Fee-Management-Adonis wiki!
 
 
-[Database Diagram]([database diragram.pdf](https://github.com/user-attachments/files/17530373/database.diragram.pdf))
+[Database Diagram](https://github.com/user-attachments/files/17530373/database.diragram.pdf)
+
+[Postman Collection](https://github.com/user-attachments/files/17530386/postman_collection.json)
